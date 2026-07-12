@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend-react run dev\"",
-    "start": "concurrently \"npm --prefix backend start\" \"npm --prefix frontend-react run preview\""
+    "start": "concurrently \"npm --prefix backend start\" \"npm --prefix frontend-react run preview\"",
+    "build": "npm --prefix frontend-react install && npm --prefix frontend-react run build"
   },
   "devDependencies": {
     "concurrently": "^8.2.0"
