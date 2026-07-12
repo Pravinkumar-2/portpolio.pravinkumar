@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-cms",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend-react run dev\"",
+    "start": "concurrently \"npm --prefix backend start\" \"npm --prefix frontend-react run preview\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
